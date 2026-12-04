@@ -25,7 +25,7 @@ FIX = {
  'commenttutappelles':"comment tu t'appelles ?",'jhabite':"j'habite",'japonais':'japonais','portugaise':'portugaise',
  'portefeuile':'portefeuille','amusante(she)':'amusante','amusant(he)':'amusant','unesoeur':'une sœur','soeur':'sœur',
  'masoeur':'ma sœur','jadore':"j'adore",'retard':'en retard','ta':'est','parles':'parles','cest':"c'est",
- 'labas':'là-bas','la-bas':'là-bas','ecole':'école',
+ 'labas':'là-bas','la-bas':'là-bas','ecole':'école','manages':'manges',
 }
 SWAP_EN = {'very','wife','live','in.','she is','there is','well','school','italian'}  # rows where the columns were typed the wrong way round
 SKIP = {('late','e'):'French cell is just "e"', ('you','yu'):'typo duplicate of "tu"', ('ah','ah'):'not a word',
@@ -74,6 +74,7 @@ def parse(path):
             say=say[0].lower()+say[1:] if say[:1].isupper() and say not in ('Louis','Londres','Tokyo','Madrid','Monsieur') else say
             meaning={'Let go':"Let's go",'Eat':"Let's eat",'In':'In / at (a city)','Lives':'Lives (he/she)','Have':'Have (you)','Neighbour':'Neighborhood','Calm / quite':'Calm / quiet'}.get(meaning,meaning)
             if say.lower()=='voisine' and meaning.lower()=='neighbor': meaning='Neighbor (female)'
+            if say.lower()=='manges': meaning='Eat (you)'
         d=seen.setdefault(cur,set())
         if say.lower() in d: skipped.append((i,en,fr,'duplicate')); continue
         d.add(say.lower()); cats[cur]['w'].append({'fr':say,'en':meaning,'ph':ph})
