@@ -11,4 +11,4 @@ A beginner French practice web app for iPhone: words with audio, verb tenses, fl
 Words from the Google Sheet (Alesi_Dict_updated.xlsx) appear under Words as Alphabet, Numbers (sheet) and My vocabulary.
 To re-sync after editing the sheet: download it as .xlsx and run
 `python3 scripts/sync_sheet.py --xlsx Alesi_Dict_updated.xlsx --commit`
-(needs `pip install openpyxl edge-tts`). It rebuilds `sheet.js` and makes audio (fr-FR-DeniseNeural) for any new word.
+(needs `pip install openpyxl edge-tts`). It rebuilds `sheet.js`, makes audio (fr-FR-DeniseNeural) for any new word, and refreshes the service-worker shell cache id.
