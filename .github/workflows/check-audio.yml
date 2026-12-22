@@ -1,0 +1,10 @@
+name: audio
+on:
+  push:
+  pull_request:
+jobs:
+  listed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_audio.py
