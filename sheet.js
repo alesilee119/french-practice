@@ -389,32 +389,32 @@ window.SHEET_THEMES={
 {
 "fr": "tante",
 "en": "Aunt",
-"ph": ""
+"ph": "say 'Tahnt'"
 },
 {
 "fr": "à",
 "en": "In / at (a city)",
-"ph": ""
+"ph": "say 'Ah'"
 },
 {
 "fr": "elle",
 "en": "She",
-"ph": ""
+"ph": "say 'El'"
 },
 {
 "fr": "il",
 "en": "He",
-"ph": ""
+"ph": "say 'Eel'"
 },
 {
 "fr": "est",
 "en": "Is",
-"ph": ""
+"ph": "say 'Ay'"
 },
 {
 "fr": "très",
 "en": "Very",
-"ph": ""
+"ph": "say 'Tray'"
 },
 {
 "fr": "amusante / amusant",
@@ -424,17 +424,17 @@ window.SHEET_THEMES={
 {
 "fr": "méchante",
 "en": "Mean",
-"ph": ""
+"ph": "say 'May-shahnt'"
 },
 {
 "fr": "ma sœur",
 "en": "My sister",
-"ph": ""
+"ph": "say 'Mah suhr'"
 },
 {
 "fr": "toujours",
 "en": "Always",
-"ph": ""
+"ph": "say 'Too-zhoor'"
 },
 {
 "fr": "intéressant / intéressante",
@@ -444,759 +444,774 @@ window.SHEET_THEMES={
 {
 "fr": "pas du tout",
 "en": "Not at all",
-"ph": ""
+"ph": "say 'Pah dyoo too'"
 },
 {
 "fr": "mais",
 "en": "But",
-"ph": ""
+"ph": "say 'May'"
 },
 {
 "fr": "bien sûr",
 "en": "Of course",
-"ph": ""
+"ph": "say 'Byehn syoor'"
 },
 {
 "fr": "mon frère",
 "en": "My brother",
-"ph": ""
+"ph": "say 'Mohn frehr'"
 },
 {
 "fr": "Louis",
 "en": "Louis",
-"ph": ""
+"ph": "say 'Loo-ee'"
 },
 {
 "fr": "chemise",
 "en": "Shirt",
-"ph": ""
+"ph": "say 'Shuh-meez'"
 },
 {
 "fr": "d'accord",
 "en": "Okay",
-"ph": ""
+"ph": "say 'Dah-kor'"
 },
 {
 "fr": "robe",
 "en": "Dress",
-"ph": ""
+"ph": "say 'Rob'"
 },
 {
 "fr": "cherche",
 "en": "Am looking",
-"ph": ""
+"ph": "say 'Shehrsh'"
 },
 {
 "fr": "vous cherchez",
 "en": "Are you",
-"ph": ""
+"ph": "say 'Voo shehr-shay'"
 },
 {
 "fr": "manteau",
 "en": "Coat",
-"ph": ""
+"ph": "say 'Mahn-toh'"
 },
 {
 "fr": "verte",
 "en": "Green",
-"ph": ""
+"ph": "say 'Vehrt'"
 },
 {
 "fr": "pull",
 "en": "Sweater",
-"ph": ""
+"ph": "say 'Pool'"
 },
 {
 "fr": "avec",
 "en": "With",
-"ph": ""
+"ph": "say 'Ah-vek'"
 },
 {
 "fr": "cravate",
 "en": "Tie",
-"ph": ""
+"ph": "say 'Krah-vaht'"
 },
 {
 "fr": "chapeau",
 "en": "Hat",
-"ph": ""
+"ph": "say 'Shah-poh'"
 },
 {
 "fr": "excuse-moi",
 "en": "Excuse me",
-"ph": ""
+"ph": "say 'Ex-kyooz mwah'"
 },
 {
 "fr": "noir",
 "en": "Black",
-"ph": ""
+"ph": "say 'Nwahr'"
 },
 {
 "fr": "ceinture",
 "en": "Belt",
-"ph": ""
+"ph": "say 'San-tyoor'"
 },
 {
 "fr": "super",
 "en": "Great",
-"ph": ""
+"ph": "say 'Syoo-pehr'"
 },
 {
 "fr": "bleu / bleue",
 "en": "Blue",
-"ph": ""
+"ph": "say 'Bluh'"
 },
 {
 "fr": "vient",
 "en": "Come",
-"ph": ""
+"ph": "say 'Vyehn'"
 },
 {
 "fr": "maintenant",
 "en": "Now",
-"ph": ""
+"ph": "say 'Man-tuh-nahn'"
 },
 {
 "fr": "neveu",
 "en": "Nephew",
-"ph": ""
+"ph": "say 'Nuh-vuh'"
 },
 {
 "fr": "américain",
 "en": "American",
-"ph": ""
+"ph": "say 'Ah-may-ree-kan'"
 },
 {
 "fr": "mexicain",
 "en": "Mexican",
-"ph": ""
+"ph": "say 'Mek-see-kan'"
 },
 {
 "fr": "mère",
 "en": "Mother",
-"ph": ""
+"ph": "say 'Mehr'"
 },
 {
 "fr": "père",
 "en": "Father",
-"ph": ""
+"ph": "say 'Pehr'"
 },
 {
 "fr": "allemand",
 "en": "German",
-"ph": ""
+"ph": "say 'Ahl-mahn'"
 },
 {
 "fr": "français",
 "en": "French",
-"ph": ""
+"ph": "say 'Frahn-say'"
 },
 {
 "fr": "anglais",
 "en": "English",
-"ph": ""
+"ph": "say 'Ahn-glay'"
 },
 {
 "fr": "parles",
 "en": "Speaks",
-"ph": ""
+"ph": "say 'Parl'"
 },
 {
 "fr": "femme",
 "en": "Wife",
-"ph": ""
+"ph": "say 'Fahm'"
 },
 {
 "fr": "Londres",
 "en": "London",
-"ph": ""
+"ph": "say 'Lohn-druh'"
 },
 {
 "fr": "Tokyo",
 "en": "Tokyo",
-"ph": ""
+"ph": "say 'Toh-kyoh'"
 },
 {
 "fr": "famille",
 "en": "Family",
-"ph": ""
+"ph": "say 'Fah-mee'"
 },
 {
 "fr": "mon",
 "en": "My",
-"ph": ""
+"ph": "say 'Mohn'"
 },
 {
 "fr": "nous allons",
 "en": "We are going",
-"ph": ""
+"ph": "say 'Noo zah-lohn'"
 },
 {
 "fr": "ton",
 "en": "Your",
-"ph": ""
+"ph": "say 'Tohn'"
 },
 {
 "fr": "venir",
 "en": "To come",
-"ph": ""
+"ph": "say 'Vuh-neer'"
 },
 {
 "fr": "mari",
 "en": "Husband",
-"ph": ""
+"ph": "say 'Mah-ree'"
 },
 {
 "fr": "avec moi",
 "en": "With me",
-"ph": ""
+"ph": "say 'Ah-vek mwah'"
 },
 {
 "fr": "espagnol",
 "en": "Spanish",
-"ph": ""
+"ph": "say 'Es-pah-nyol'"
 },
 {
 "fr": "sac",
 "en": "Bag",
-"ph": ""
+"ph": "say 'Sahk'"
 },
 {
 "fr": "portable",
 "en": "Cell phone",
-"ph": ""
+"ph": "say 'Por-tah-bluh'"
 },
 {
 "fr": "où",
 "en": "Where",
-"ph": ""
+"ph": "say 'Oo'"
 },
 {
 "fr": "dans",
 "en": "In / at (a city)",
-"ph": ""
+"ph": "say 'Dahn'"
 },
 {
 "fr": "elle est",
 "en": "It is",
-"ph": ""
+"ph": "say 'El ay'"
 },
 {
 "fr": "clé",
 "en": "Key",
-"ph": ""
+"ph": "say 'Klay'"
 },
 {
 "fr": "poche",
 "en": "Pocket",
-"ph": ""
+"ph": "say 'Posh'"
 },
 {
 "fr": "ici",
 "en": "Here",
-"ph": ""
+"ph": "say 'Ee-see'"
 },
 {
 "fr": "valise",
 "en": "Suitcase",
-"ph": ""
+"ph": "say 'Vah-leez'"
 },
 {
 "fr": "chargeur",
 "en": "Charger",
-"ph": ""
+"ph": "say 'Shar-zhuhr'"
 },
 {
 "fr": "portefeuille",
 "en": "Wallet",
-"ph": ""
+"ph": "say 'Port-fuh-ee'"
 },
 {
 "fr": "lourd",
 "en": "Heavy",
-"ph": ""
+"ph": "say 'Loord'"
 },
 {
 "fr": "attention",
 "en": "Careful",
-"ph": ""
+"ph": "say 'Ah-tahn-syohn'"
 },
 {
 "fr": "en retard",
 "en": "Late",
-"ph": ""
+"ph": "say 'Ruh-tar'"
 },
 {
 "fr": "prêt / prête",
 "en": "Ready",
-"ph": ""
+"ph": "say 'Pret'"
 },
 {
 "fr": "rapide",
 "en": "Fast",
-"ph": ""
+"ph": "say 'Rah-peed'"
 },
 {
 "fr": "un peu",
 "en": "A bit",
-"ph": ""
+"ph": "say 'Uhn puh'"
 },
 {
 "fr": "tu es",
 "en": "You are",
-"ph": ""
+"ph": "say 'Too ay'"
 },
 {
 "fr": "voiture",
 "en": "Car",
-"ph": ""
+"ph": "say 'Vwah-tyoor'"
 },
 {
 "fr": "on y va",
 "en": "Let's go",
-"ph": ""
+"ph": "say 'Ohn ee vah'"
 },
 {
 "fr": "vite",
 "en": "Quick",
-"ph": ""
+"ph": "say 'Veet'"
 },
 {
 "fr": "je suis ici",
 "en": "I am here",
-"ph": ""
+"ph": "say 'Zhuh swee ee-see'"
 },
 {
 "fr": "mangeons",
 "en": "Let's eat",
-"ph": ""
+"ph": "say 'Mahn-zhohn'"
 },
 {
 "fr": "où est",
 "en": "Where",
-"ph": ""
+"ph": "say 'Oo ay'"
 },
 {
 "fr": "prêt",
 "en": "Ready",
-"ph": ""
+"ph": "say 'Pret'"
 },
 {
 "fr": "suis",
 "en": "Am",
-"ph": ""
+"ph": "say 'Swee'"
 },
 {
 "fr": "japonais",
 "en": "Japanese",
-"ph": ""
+"ph": "say 'Zhah-poh-nay'"
 },
 {
 "fr": "jardin",
 "en": "Yard",
-"ph": ""
+"ph": "say 'Zhar-dan'"
 },
 {
 "fr": "maison",
 "en": "House",
-"ph": ""
+"ph": "say 'May-zohn'"
 },
 {
 "fr": "grand",
 "en": "Big",
-"ph": ""
+"ph": "say 'Grahn'"
 },
 {
 "fr": "contente",
 "en": "Happy",
-"ph": ""
+"ph": "say 'Kohn-tahnt'"
 },
 {
 "fr": "parce que",
 "en": "Because",
-"ph": ""
+"ph": "say 'Pars-kuh'"
 },
 {
 "fr": "canapé",
 "en": "Couch",
-"ph": ""
+"ph": "say 'Kah-nah-pay'"
 },
 {
 "fr": "salon",
 "en": "Living room",
-"ph": ""
+"ph": "say 'Sah-lohn'"
 },
 {
 "fr": "joli",
 "en": "Pretty",
-"ph": ""
+"ph": "say 'Zhoh-lee'"
 },
 {
 "fr": "petit",
 "en": "Small",
-"ph": ""
+"ph": "say 'Puh-tee'"
 },
 {
 "fr": "adore",
 "en": "Love",
-"ph": ""
+"ph": "say 'Ah-dor'"
 },
 {
 "fr": "cuisine",
 "en": "Kitchen",
-"ph": ""
+"ph": "say 'Kwee-zeen'"
 },
 {
 "fr": "table",
 "en": "Table",
-"ph": ""
+"ph": "say 'Tah-bluh'"
 },
 {
 "fr": "qu'elle est",
 "en": "She is",
-"ph": ""
+"ph": "say 'Kel'"
 },
 {
 "fr": "chaise",
 "en": "Chair",
-"ph": ""
+"ph": "say 'Shez'"
 },
 {
 "fr": "plante",
 "en": "Plant",
-"ph": ""
+"ph": "say 'Plahnt'"
 },
 {
 "fr": "il y a",
 "en": "There is",
-"ph": ""
+"ph": "say 'Eel ee ah'"
 },
 {
 "fr": "j'adore",
 "en": "I love",
-"ph": ""
+"ph": "say 'Zhah-dor'"
 },
 {
 "fr": "idée",
 "en": "Idea",
-"ph": ""
+"ph": "say 'Ee-day'"
 },
 {
 "fr": "chat",
 "en": "Cat",
-"ph": ""
+"ph": "say 'Shah'"
 },
 {
 "fr": "pour",
 "en": "For",
-"ph": ""
+"ph": "say 'Poor'"
 },
 {
 "fr": "chien",
 "en": "Dog",
-"ph": ""
+"ph": "say 'Shyehn'"
 },
 {
 "fr": "salut",
 "en": "Hi",
-"ph": ""
+"ph": "say 'Sah-loo'"
 },
 {
-"fr": "pardon",
+"fr": "pardon / désolé",
 "en": "Sorry",
-"ph": ""
+"ph": "say 'Par-dohn' / 'Day-zoh-lay'"
 },
 {
 "fr": "bienvenue",
 "en": "Welcome",
-"ph": ""
+"ph": "say 'Byehn-vuh-noo'"
 },
 {
 "fr": "comment tu t'appelles ?",
 "en": "What's your name",
-"ph": ""
+"ph": "say 'Koh-mahn too tah-pel'"
 },
 {
 "fr": "ça va bien",
 "en": "Are you well",
-"ph": ""
+"ph": "say 'Sah vah byehn'"
 },
 {
 "fr": "copain",
 "en": "Boyfriend",
-"ph": ""
+"ph": "say 'Koh-pan'"
 },
 {
 "fr": "j'habite",
 "en": "I live",
-"ph": ""
+"ph": "say 'Zhah-beet'"
 },
 {
 "fr": "parle",
 "en": "Speak",
-"ph": ""
+"ph": "say 'Parl'"
 },
 {
 "fr": "travaille",
 "en": "Work",
-"ph": ""
+"ph": "say 'Trah-vye'"
 },
 {
 "fr": "copine",
 "en": "Girlfriend",
-"ph": ""
+"ph": "say 'Koh-peen'"
 },
 {
 "fr": "Madrid",
 "en": "Madrid",
-"ph": ""
+"ph": "say 'Mah-dreed'"
 },
 {
 "fr": "bureau",
 "en": "Office",
-"ph": ""
+"ph": "say 'Byoo-roh'"
 },
 {
 "fr": "portugaise",
 "en": "Portuguese",
-"ph": ""
+"ph": "say 'Por-too-gez'"
 },
 {
 "fr": "toi Aussi",
 "en": "You too",
-"ph": ""
+"ph": "say 'Twah oh-see'"
 },
 {
 "fr": "parler",
 "en": "To speak",
-"ph": ""
+"ph": "say 'Par-lay'"
 },
 {
 "fr": "peu",
 "en": "Bit",
-"ph": ""
+"ph": "say 'Puh'"
 },
 {
 "fr": "tous les jours",
 "en": "Everyday",
-"ph": ""
+"ph": "say 'Too lay zhoor'"
 },
 {
 "fr": "connais",
 "en": "Know",
-"ph": ""
+"ph": "say 'Koh-nay'"
 },
 {
 "fr": "voisine",
 "en": "Neighbor (female)",
-"ph": ""
+"ph": "say 'Vwah-zeen'"
 },
 {
 "fr": "aussi",
 "en": "Too",
-"ph": ""
+"ph": "say 'Oh-see'"
 },
 {
 "fr": "marocain",
 "en": "Moroccan",
-"ph": ""
+"ph": "say 'Mah-roh-kan'"
 },
 {
 "fr": "cool",
 "en": "Cool",
-"ph": ""
+"ph": "say 'Kool'"
 },
 {
 "fr": "c'est",
 "en": "This is",
-"ph": ""
+"ph": "say 'Say'"
 },
 {
 "fr": "rue",
 "en": "Street",
-"ph": ""
+"ph": "say 'Roo'"
 },
 {
 "fr": "quartier",
 "en": "Neighborhood",
-"ph": ""
+"ph": "say 'Kar-tyay'"
 },
 {
 "fr": "propre",
 "en": "Clean",
-"ph": ""
+"ph": "say 'Proh-pruh'"
 },
 {
 "fr": "parc",
 "en": "Park",
-"ph": ""
+"ph": "say 'Park'"
 },
 {
 "fr": "calme",
 "en": "Calm / quiet",
-"ph": ""
+"ph": "say 'Kahlm'"
 },
 {
 "fr": "marches",
 "en": "Walk",
-"ph": ""
+"ph": "say 'Marsh'"
 },
 {
 "fr": "souvent",
 "en": "Often",
-"ph": ""
+"ph": "say 'Soo-vahn'"
 },
 {
 "fr": "là-bas",
 "en": "Over there",
-"ph": ""
+"ph": "say 'Lah-bah'"
 },
 {
 "fr": "école",
 "en": "School",
-"ph": ""
+"ph": "say 'Ay-kol'"
 },
 {
 "fr": "banque",
 "en": "Bank",
-"ph": ""
+"ph": "say 'Bahnk'"
 },
 {
 "fr": "italien",
 "en": "Italian",
-"ph": ""
+"ph": "say 'Ee-tah-lyehn'"
 },
 {
 "fr": "manger",
 "en": "To eat",
-"ph": ""
+"ph": "say 'Mahn-zhay'"
 },
 {
 "fr": "arabe",
 "en": "Arabic",
-"ph": ""
+"ph": "say 'Ah-rahb'"
 },
 {
 "fr": "chinoise",
 "en": "Chinese",
-"ph": ""
+"ph": "say 'Shee-nwahz'"
 },
 {
 "fr": "rencontre",
 "en": "Is meeting",
-"ph": ""
+"ph": "say 'Rahn-kohn-truh'"
 },
 {
 "fr": "manges",
 "en": "Eat (you)",
-"ph": ""
+"ph": "say 'Mahnzh'"
 },
 {
 "fr": "marcher",
 "en": "To walk",
-"ph": ""
+"ph": "say 'Mar-shay'"
+},
+{
+"fr": "pardon",
+"en": "Sorry",
+"ph": "say 'Par-dohn'"
 },
 {
 "fr": "mariee",
 "en": "Marry",
-"ph": ""
+"ph": "say 'Mah-ryay'"
 },
 {
 "fr": "intelligente",
 "en": "Smart",
-"ph": ""
+"ph": "say 'An-tel-ee-zhahnt'"
 },
 {
 "fr": "ses",
 "en": "Her",
-"ph": ""
+"ph": "say 'Say'"
 },
 {
 "fr": "deux",
 "en": "Two",
-"ph": ""
+"ph": "say 'Duh'"
 },
 {
 "fr": "habiter",
 "en": "To live",
-"ph": ""
+"ph": "say 'Ah-bee-tay'"
 },
 {
 "fr": "livre",
 "en": "Book",
-"ph": ""
+"ph": "say 'Lee-vruh'"
 },
 {
 "fr": "etudies",
 "en": "Study",
-"ph": ""
+"ph": "say 'Ay-too-dee'"
 },
 {
 "fr": "stylo",
 "en": "Pen",
-"ph": ""
+"ph": "say 'Stee-loh'"
 },
 {
 "fr": "uNIVERSITE",
 "en": "University",
-"ph": ""
+"ph": "say 'Oo-nee-vehr-see-tay'"
 },
 {
 "fr": "j ETUDIE",
 "en": "I study",
-"ph": ""
+"ph": "say 'Zhay-too-dee'"
 },
 {
 "fr": "ville",
 "en": "City",
-"ph": ""
+"ph": "say 'Veel'"
 },
 {
 "fr": "professeur",
 "en": "Professor",
-"ph": ""
+"ph": "say 'Proh-feh-suhr'"
 },
 {
 "fr": "un etudiant",
 "en": "Male student",
-"ph": ""
+"ph": "say 'Uhn nay-too-dyahn'"
 },
 {
 "fr": "francais",
 "en": "French",
-"ph": ""
+"ph": "say 'Frahn-say'"
 },
 {
 "fr": "je suis",
 "en": "I am",
-"ph": ""
+"ph": "say 'Zhuh swee'"
 },
 {
 "fr": "his name is",
 "en": "Il s appelle",
-"ph": ""
+"ph": "say 'Eel sah-pel'"
 },
 {
 "fr": "une professure",
 "en": "Female professor",
-"ph": ""
+"ph": "say 'Oon proh-feh-suhr'"
 },
 {
 "fr": "a demain",
 "en": "See you tomorrow",
-"ph": ""
+"ph": "say 'Ah duh-man'"
 },
 {
 "fr": "anglaise",
 "en": "English",
-"ph": ""
+"ph": "say 'Ahn-glez'"
 },
 {
 "fr": "etudiante",
 "en": "Student",
-"ph": ""
+"ph": "say 'Ay-too-dyahnt'"
+},
+{
+"fr": "ma lune de miel",
+"en": "My honeymoon",
+"ph": "say 'Mah loon duh myel'"
+},
+{
+"fr": "billet",
+"en": "Ticket",
+"ph": "say 'Bee-yay'"
 }
 ]
 }
 };
-window.SHEET_AUDIO=["02a57704", "064bed2e", "06bda83e", "07041ffe", "0bc9521c", "0c18c3b3", "0cf4c1bd", "0ec38d0d", "0fd9d090", "0ff89282", "1044d668", "1144d7fb", "11b57d04", "15ef663d", "17d06d36", "1843982e", "196075c5", "1c992d10", "1d18b0d8", "1e63c735", "21cd409f", "224af179", "2321aef4", "24e9d37d", "2531ee09", "2c3274f1", "2d07fb0b", "2d985730", "2fb1a5fc", "302eee65", "324843cd", "32db4b68", "32eb32ac", "32f1533f", "34eb0241", "352f9485", "37a02e9a", "380deee8", "38875d28", "38c5fb99", "38e07335", "3a6dcc63", "3b0301ba", "3b03c099", "3b14a11c", "3f387778", "41e2e7aa", "4235f994", "46c441f5", "471a6efc", "49941e78", "4a9c9bdf", "4c4557e2", "50726726", "50c1b3f7", "51c8f5a2", "51cf5e83", "5201708b", "5332f834", "544a0dd1", "55879461", "566084c2", "5763fbbf", "58d37fa6", "5b09948b", "5ba17747", "5c3427f1", "5c947cd1", "5e25208d", "5fae1483", "60068dba", "61433a5a", "64b134eb", "650b613f", "655f9eb9", "662ef7ee", "666cfa4d", "67491110", "683d7cdc", "683f73c8", "693d7e6f", "6983e42a", "6a0304fb", "6a416832", "6a4b8c11", "6ae52341", "6b781b51", "708705c4", "719976cd", "75d152b1", "7679d3e1", "77e462a2", "785a26c4", "7899c4a7", "7c714f49", "7d6cb289", "7eddd59a", "7ee10b64", "7f8df318", "812d107e", "834dffe5", "83c3216e", "83f3d6ad", "844332b7", "84611f5c", "85c4a2a7", "85d69920", "8b112bdf", "8b8f8d5c", "8d462c28", "8d8f7409", "8fec80e7", "9134e31c", "9317e5ab", "95809ad7", "95bf9eb3", "976803d5", "9a134bb4", "9ae7d5d8", "9b446a58", "9c12bbb0", "9ca55681", "9d10cc7e", "a05718d4", "a0ea4785", "a1554e3d", "a210a877", "a24bf9ab", "a38d8f75", "a596c1ec", "a8523358", "a9285fb6", "aa12ba38", "aab8afe5", "aab9c39d", "ab52ed7e", "ac89c6a6", "aebc9703", "b05b1a27", "b2308848", "b2cc1e65", "b3474d8f", "b550a626", "b5732321", "b61b2a0a", "b64835db", "b77b06f4", "b8fe61f1", "b9f8ac53", "bada3b51", "bc442e89", "be1a5448", "bf3d8c47", "bf4a1901", "c00bf080", "c10bf213", "c20bf3a6", "c30bf539", "c40bf6cc", "c4af7f7a", "c60bf9f2", "c68e38c8", "c70bfb85", "c80bfd18", "c81a88ac", "c90bfeab", "c97ae7c6", "c9df773d", "ca0c003e", "ca3007ab", "cb0c01d1", "cb270ee2", "cc0c0364", "cd0c04f7", "cd7e5be5", "cd9aa447", "ce0c068a", "ce15f865", "cf0c081d", "cf23250c", "cfa2e287", "d00c09b0", "d042526c", "d10c0b43", "d12f7204", "d14d55f8", "d20c0cd6", "d21eec7d", "d30c0e69", "d378542b", "d40c0ffc", "d48808f9", "d50c118f", "d5bdfeca", "d60c1322", "d70c14b5", "d70c48c7", "d790c41f", "d7becab4", "d7d27e0c", "d8335825", "d8becc47", "d98a472a", "db70d704", "db7eb388", "dc0c1c94", "dd0c1e27", "df0c214d", "e00b6eca", "e00ed741", "e117e8b9", "e31ca74e", "e362a822", "e4325ab9", "e492c513", "e765b940", "e7e7e0c4", "e99e8241", "e9c9dbdb", "eea91f41", "ef9d157e", "f02174a2", "f03e2abc", "f29e81f6", "f3f1a97e", "f3f65e5e", "f5f5dc4c", "f742f026", "f77e01d4", "fb5709e8", "fba957fb", "fce55495", "fd4cf1f2", "fdb51b9e", "ff75bf33"];
+window.SHEET_AUDIO=["02a57704", "064bed2e", "06bda83e", "07041ffe", "0bc9521c", "0c18c3b3", "0cf4c1bd", "0ec38d0d", "0fd9d090", "0ff89282", "1044d668", "1144d7fb", "11b57d04", "15ef663d", "17d06d36", "1843982e", "196075c5", "1c992d10", "1d18b0d8", "1e63c735", "21cd409f", "224af179", "2321aef4", "24e9d37d", "2531ee09", "2c3274f1", "2d07fb0b", "2d985730", "2fb1a5fc", "302eee65", "324843cd", "32db4b68", "32eb32ac", "32f1533f", "34eb0241", "352f9485", "37a02e9a", "380deee8", "38875d28", "38c5fb99", "38e07335", "3a6dcc63", "3b0301ba", "3b03c099", "3b14a11c", "3f387778", "41e2e7aa", "4235f994", "46c441f5", "471a6efc", "49941e78", "4a9c9bdf", "4c4557e2", "50726726", "50c1b3f7", "51c8f5a2", "51cf5e83", "5201708b", "5332f834", "544a0dd1", "55879461", "566084c2", "5763fbbf", "58d37fa6", "5b09948b", "5ba17747", "5c3427f1", "5c947cd1", "5e25208d", "5fae1483", "60068dba", "61433a5a", "64b134eb", "650b613f", "655f9eb9", "662ef7ee", "666cfa4d", "67491110", "683d7cdc", "683f73c8", "693d7e6f", "6983e42a", "6a0304fb", "6a416832", "6a4b8c11", "6ae52341", "6b781b51", "708705c4", "719976cd", "748fa861", "75d152b1", "7679d3e1", "77e462a2", "785a26c4", "7899c4a7", "7c714f49", "7d6cb289", "7eddd59a", "7ee10b64", "7f8df318", "812d107e", "834dffe5", "83c3216e", "83f3d6ad", "844332b7", "84611f5c", "85c4a2a7", "85d69920", "8b112bdf", "8b24189d", "8b8f8d5c", "8d462c28", "8d8f7409", "8fec80e7", "9134e31c", "9317e5ab", "95809ad7", "95bf9eb3", "976803d5", "9a134bb4", "9ae7d5d8", "9b446a58", "9c12bbb0", "9ca55681", "9d10cc7e", "a05718d4", "a0ea4785", "a1554e3d", "a210a877", "a24bf9ab", "a38d8f75", "a596c1ec", "a8523358", "a9285fb6", "aa12ba38", "aab8afe5", "aab9c39d", "ab52ed7e", "ac89c6a6", "aebc9703", "b05b1a27", "b2308848", "b2cc1e65", "b3474d8f", "b550a626", "b5732321", "b61b2a0a", "b64835db", "b77b06f4", "b8fe61f1", "b9f8ac53", "bada3b51", "bc442e89", "be1a5448", "bf3d8c47", "bf4a1901", "c00bf080", "c10bf213", "c20bf3a6", "c30bf539", "c40bf6cc", "c4af7f7a", "c60bf9f2", "c68e38c8", "c70bfb85", "c80bfd18", "c81a88ac", "c90bfeab", "c97ae7c6", "c9df773d", "ca0c003e", "ca3007ab", "cb0c01d1", "cb270ee2", "cc0c0364", "cd0c04f7", "cd7e5be5", "cd9aa447", "ce0c068a", "ce15f865", "cf0c081d", "cf23250c", "cfa2e287", "d00c09b0", "d042526c", "d10c0b43", "d12f7204", "d14d55f8", "d20c0cd6", "d21eec7d", "d30c0e69", "d378542b", "d40c0ffc", "d48808f9", "d50c118f", "d5bdfeca", "d60c1322", "d70c14b5", "d70c48c7", "d790c41f", "d7becab4", "d7d27e0c", "d8335825", "d8becc47", "d98a472a", "db70d704", "db7eb388", "dc0c1c94", "dd0c1e27", "df0c214d", "e00b6eca", "e00ed741", "e117e8b9", "e31ca74e", "e362a822", "e4325ab9", "e492c513", "e765b940", "e7e7e0c4", "e92d44c9", "e99e8241", "e9c9dbdb", "eea91f41", "ef9d157e", "f02174a2", "f03e2abc", "f29e81f6", "f3f1a97e", "f3f65e5e", "f5f5dc4c", "f742f026", "f77e01d4", "fb5709e8", "fba957fb", "fce55495", "fd4cf1f2", "fdb51b9e", "ff75bf33"];
